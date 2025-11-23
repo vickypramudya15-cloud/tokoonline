@@ -1,0 +1,132 @@
+body { 
+    font-family: Arial, sans-serif; 
+    margin: 0; 
+    padding: 0; }
+
+
+header { background: #191414; 
+         color: white;
+         padding: 15px; 
+         text-align: center; 
+        }
+
+nav { background: #444; 
+      padding: 10px; 
+      text-align: center; }
+
+nav a { color: white;
+        margin: 0 15px;
+        text-decoration: none; 
+    }
+#link {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    list-style: none;
+    padding: 0;
+}
+
+.link {
+   color: white;
+   text-decoration: none;
+   padding: 10px;
+}
+
+.link:hover{
+    background-color: black;
+    color: white;
+}
+
+main{
+    display: flex;
+    gap: 30px;
+    padding: 30px;
+}
+
+article {
+    flex: 4;
+    background-color: blue;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: none;
+}
+
+.home-img{
+    width: 100%;
+    max-width: 200%;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+aside {
+    flex: 1;
+    background-color: black;
+    color: white;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    border: 2px solid green;
+}
+
+aside img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.gambar {
+    width: 100%;
+    height: auto;
+    max-width: 250%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+section { padding: 40px; }
+
+#tentang {
+    background-color: gray;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+#kontak{
+    background-color: blue;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.produk-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background-color: white;
+    color:  black;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+    background-color: gray;
+    color: white;
+    padding: 18px;
+    margin-top: 20px;
+}
+
+.banner { background: #eee;
+          padding: 30px; 
+          text-align: left;
+}
+
+
+
+
+
